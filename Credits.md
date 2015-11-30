@@ -2,7 +2,7 @@
 ### Server
 - Maven
 - Git
-- 
+
 ### Client
 - Some jsf components with [primefaces](https://github.com/primefaces/primefaces)
 - Styles created using the [less](http://lesscss.org) preprocessor by  [Alexis Sellier](https://github.com/cloudhead)
