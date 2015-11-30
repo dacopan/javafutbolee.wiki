@@ -1,4 +1,4 @@
-## Credits
+Some libs and frameworks used to construct project at server side and client side's view
 ### Server
 - Maven
 - Git
