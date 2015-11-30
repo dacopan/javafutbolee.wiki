@@ -1,0 +1,1 @@
+![firma](https://docs.google.com/uc?authuser=0&id=0B32vVHku7fXqTjNPUkRsVTEwNWs&export=download)
