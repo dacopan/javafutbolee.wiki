@@ -23,11 +23,14 @@ $ git clone https://github.com/dacopan/javafutbolee.git
 
 ### Node
 * [Download](https://nodejs.org/en/) and install Node.js
+
+> if use ubuntu follow [this](https://github.com/nodejs/node-v0.x-archive/wiki/Installing-Node.js-via-package-manager)
+
 * Install required node modules
 ```
 # npm install -g bower gulp gulp-concat gulp-less gulp-minify-css gulp-uglify gulp-load-plugins rimraf
 ```
-*
+
 
 ### Work with assets
  JavaFutbolEE use {less} to generate css files
