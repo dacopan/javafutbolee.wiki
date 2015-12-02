@@ -11,8 +11,50 @@
 * Configure Git to use your username & email of GitHub
 
 ```shell
-git config --global user.name "GITHUB_USERNAME"
-git config --global user.email "GITHUB_USER_EMAIL"
+$ git config --global user.name "GITHUB_USERNAME"
+$ git config --global user.email "GITHUB_USER_EMAIL"
 ```
 
-* 
+* create folder to store repo and locate in (PROJECT_FOLDER: ie. javafutbolee)
+* clone repo
+```shell
+$ git clone https://github.com/dacopan/javafutbolee.git
+```
+
+### Node
+* [Download](https://nodejs.org/en/) and install Node.js
+* Install required node modules
+```
+# npm install -g bower gulp gulp-concat gulp-less gulp-minify-css gulp-uglify gulp-load-plugins rimraf
+```
+*
+
+### Work with assets
+ JavaFutbolEE use {less} to generate css files
+* locate in resources folder of web project module
+```shell
+$ cd PROJECT_FOLDER/javafutbolee/javafutbolee-web/src/main/webapp
+```
+
+* Install node links to required node modules  
+```
+# npm link bower gulp gulp-concat gulp-less gulp-minify-css gulp-uglify gulp-load-plugins rimraf
+```
+* install bower packages
+```shell
+$ bower install
+```
+
+> If you have troubles with bower. You should configure github's ssh keys as show in my gist. Before execute bower command.
+
+* now you can run gulp to compile assets
+```shell
+$ gulp
+```
+
+### Run
+Congratulations, now you have a full configured environment to compile and run JavaFutbolEE, to make it, please run your netbeans ide and open this project with its 3 modules.
+
+If you have questions please contact me on chatroom or email, also if you find any bug, or have suggestions please open a new issue on github.
+
+All pull requests are welcome.
