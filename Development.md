@@ -28,7 +28,7 @@ $ git clone https://github.com/dacopan/javafutbolee.git
 
 * Install required node modules
 ```
-# npm install -g bower gulp gulp-concat gulp-less gulp-minify-css gulp-uglify gulp-load-plugins rimraf
+# npm install -g bower gulp gulp-concat gulp-less gulp-minify-css gulp-minify-html gulp-uglify gulp-load-plugins rimraf
 ```
 
 
@@ -52,7 +52,7 @@ $ bower install
 
 * now you can run gulp to compile assets
 ```shell
-$ gulp
+$ gulp allx
 ```
 
 ### Run
