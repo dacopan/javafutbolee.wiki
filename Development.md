@@ -36,12 +36,12 @@ $ git clone https://github.com/dacopan/javafutbolee.git
  JavaFutbolEE use {less} to generate css files
 * locate in resources folder of web project module
 ```shell
-$ cd PROJECT_FOLDER/javafutbolee/javafutbolee-web/src/main/webapp
+$ cd PROJECT_FOLDER
 ```
 
 * Install node links to required node modules  
 ```
-# npm link bower gulp gulp-concat gulp-less gulp-minify-css gulp-uglify gulp-load-plugins rimraf
+# npm link bower gulp gulp-concat gulp-less gulp-minify-css gulp-minify-html gulp-uglify gulp-load-plugins rimraf
 ```
 * install bower packages
 ```shell
